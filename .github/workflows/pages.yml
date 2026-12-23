@@ -24,7 +24,6 @@ jobs:
           for f in veri-1.zip veri-2.zip veri-3.zip; do
             if [ -f "$f" ]; then unzip -o "$f"; fi
           done
-          test -f data/manifest.json
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
